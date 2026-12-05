@@ -4,8 +4,7 @@
 
 - 🏢 Delivering production GenAI solutions for the **TCS CTO team**: lending, healthcare, telecom, procurement and finance
 - 👥 Managing and mentoring a team of 5 engineers on a CTO GenAI project
-- 🩺 Engineering lead for **[SAMANVAY](https://samanvay-care.netlify.app)**, an oncology care-continuity platform
-- 🔭 Building **God's Eye Net**: LangGraph agents that report, debate and fact-check live news on a 3D globe
+
 - 🧪 Going deep on LLM evals, agent reliability, MCP and tool use, and interpretability basics
 
 ---
